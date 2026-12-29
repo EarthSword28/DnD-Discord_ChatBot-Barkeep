@@ -1,0 +1,27 @@
+{
+    "dbb": {
+        "prefixes": {
+            "main": "!",
+            "servers": {}
+        },
+        "owners": []
+    },
+    "discord": {
+        "servers": {},
+        "members": {},
+        "users": {}
+    },
+    "blocks": {},
+    "custom": {
+        "SchedulerTimer": {
+            "barkeep-backup-timer": {
+                "id": "barkeep-backup-timer",
+                "scheduletime": "0 3 * * *",
+                "removedOnFinish": false,
+                "content": "0 3 * * *"
+            }
+        },
+        "ChatbotThreadID": 1549034126374338600,
+        "conversation_context_id": "undefined"
+    }
+}

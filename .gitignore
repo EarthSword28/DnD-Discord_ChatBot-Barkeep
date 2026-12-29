@@ -1,0 +1,5 @@
+/blocks/*
+/.vscode/*
+/conversation_backups/*
+node_modules/*
+.env

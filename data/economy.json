@@ -1,0 +1,36 @@
+{
+    "jobs": [
+        {
+            "id": 1,
+            "name": "watch",
+            "description": "keep watch on the ship"
+        },
+        {
+            "id": 2,
+            "name": "navigate",
+            "description": "help determine a course for the ship"
+        },
+        {
+            "id": 3,
+            "name": "cook",
+            "description": "prepare meals for the crew"
+        },
+        {
+            "id": 4,
+            "name": "deck",
+            "description": "help maintain the ship"
+        },
+        {
+            "id": 5,
+            "name": "logbook",
+            "description": "make notes about the voyage"
+        }
+    ],
+    "job_rp_tables": {
+        "watch": ["option 1", "option 2", "option 3"],
+        "navigate": ["option 1", "option 2", "option 3"],
+        "cook": ["option 1", "option 2", "option 3"],
+        "deck": ["option 1", "option 2", "option 3"],
+        "logbook": ["option 1", "option 2", "option 3"]
+    }
+}
