@@ -3,3 +3,4 @@
 /conversation_backups/*
 node_modules/*
 .env
+!/blocks/barkeep_*
