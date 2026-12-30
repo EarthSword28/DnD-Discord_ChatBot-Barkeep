@@ -1,6 +1,12 @@
-# COMMANDS
+# Barkeep Bot
 
-## SLASH COMMANDS
+## Description
+This AI Chatbot was developed for a D&D roleplaying server to be used as the NPC barkeep. It is designed to be small scale and for use in a single text channel at a time, without conversations spilling over in different threads/channels. It is able to hold multiple conversations at the same time, as long as these never interact with eachother.
+This bot is designed for personal use insteat of commercial use, so some of its features may still be lacking at the moment.
+
+## Commands
+
+### Slash Commands
 ``/backup overview``        (Admin command) View the amount of time between backups.
 
 ``/backup create``          (Admin command) Create a new backup.
@@ -30,11 +36,11 @@
 ``/npc``                                        Call a modal to add the NPC description to the AI conversation.
 
 
-## PREFIX COMMANDS
+### Prefix Commands
 ``!prefix <new prefix>``    View the bot prefix, or change the prefix if you have Manage Server permission. Use ```default``` to set the prefix back to the default of u! or ! (Admin command)
 
 
-## HYBRID COMMANDS
+### Hybrid Commands
 ``rename``                        (Admin command) Give the bot a new display name.
 
 ``add-money <user> <amount>``     (Admin command) Add money to a users cash balance.
@@ -50,5 +56,5 @@
 ``spend <amount> (reason)``       Spend a certain amount of money.
 
 
-## TEST COMMANDS (Temporary)
+### Test Commands (Temporary)
 ``reset``                   (Slash command) Reset the work time for the user.
