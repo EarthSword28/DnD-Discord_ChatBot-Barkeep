@@ -35,6 +35,8 @@ This bot is designed for personal use insteat of commercial use, so some of its 
 
 ``/npc``                                        Call a modal to add the NPC description to the AI conversation.
 
+``/display``                                    Call a modal to add the Bot NPC description to the AI conversation.
+
 
 ### Prefix Commands
 ``!prefix <new prefix>``    View the bot prefix, or change the prefix if you have Manage Server permission. Use ```default``` to set the prefix back to the default of u! or ! (Admin command)
