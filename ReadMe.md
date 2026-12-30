@@ -27,7 +27,7 @@ This bot is designed for personal use insteat of commercial use, so some of its 
 
 ``/channel view (channel)`` (Admin command) View the current bot permissions in a Thread/Text Channel. ``channel``: The Text Channel/Thread to view the bot permissions in, defaults to the current channel.
 
-``/context <context> (type)`` (Admin command)   Give additional Out Of Character information/context to the bot. ``context``: The information/context to give to the bot. ``type``: The type of information sent (optional).
+``/context <context> (type) attachment`` (Admin command)   Give additional Out Of Character information/context to the bot. ``context``: The information/context to give to the bot. ``type``: The type of information sent (optional). ``attachment``: Any files that can give additional context.
 
 ``/context-link <channel>``   (Admin command)   Link the "Who's Who" channel to the RP channel. (Must be used in context channel.) ``channel``: The RP channel to link the "Who's Who" channel to.
 
