@@ -8108,7 +8108,7 @@
                         "y": 200,
                         "z": 0,
                         "width": 310,
-                        "height": 660,
+                        "height": 690,
                         "lock": false,
                         "name": "text",
                         "inputs": {},
@@ -8135,7 +8135,8 @@
                             "text20": "context-link",
                             "text21": "character",
                             "text22": "npc",
-                            "text23": "display"
+                            "text23": "barkeep",
+                            "text24": "edit"
                         },
                         "outputs": {
                             "text": [
@@ -8210,6 +8211,9 @@
                                 ],
                                 [
                                     "3doT9Pxucv"
+                                ],
+                                [
+                                    "xwyEB1YVcR"
                                 ]
                             ]
                         },
@@ -8221,7 +8225,7 @@
                         "y": 200,
                         "z": 0,
                         "width": 310,
-                        "height": 610,
+                        "height": 640,
                         "lock": false,
                         "name": "text",
                         "inputs": {},
@@ -8246,7 +8250,8 @@
                             "text18": "chore",
                             "text19": "context",
                             "text20": "type",
-                            "text21": "file"
+                            "text21": "file",
+                            "text22": "character"
                         },
                         "outputs": {
                             "text": [
@@ -8338,6 +8343,10 @@
                                 [
                                     "lgdO82qQvO",
                                     "XFKzflfLtZ"
+                                ],
+                                [
+                                    "PNPV1qbclK",
+                                    "ii4grab2Ih"
                                 ]
                             ]
                         },
@@ -14731,10 +14740,10 @@
                         },
                         "outputs": {
                             "action": [
-                                "r4UVc3DcCI"
+                                "3MNswfzFyf"
                             ],
                             "slash_cmds": [
-                                "vBxkAuaSlx"
+                                "j3ygqEJ8gQ"
                             ]
                         },
                         "active": true
@@ -14751,7 +14760,7 @@
                         "inputs": {},
                         "options": {
                             "type": "slash",
-                            "command": "display",
+                            "command": "barkeep",
                             "sub": "",
                             "group": "",
                             "comparison": "equals"
@@ -14830,6 +14839,188 @@
                         },
                         "outputs": {
                             "action": []
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 1550,
+                        "y": 4050,
+                        "z": 0,
+                        "width": 470,
+                        "height": 240,
+                        "lock": false,
+                        "name": "create_slash_command_advanced",
+                        "inputs": {
+                            "action": "nX7kzjhrSr",
+                            "name": "xwyEB1YVcR",
+                            "desc": "LxYlEMnmOU",
+                            "options": "WGFWHSf5ir",
+                            "commands": "j3ygqEJ8gQ"
+                        },
+                        "options": {
+                            "namee": "",
+                            "descc": "Edit the Character Description",
+                            "permission": "0"
+                        },
+                        "outputs": {
+                            "action": [
+                                "r4UVc3DcCI"
+                            ],
+                            "slash_cmds": [
+                                "vBxkAuaSlx"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 1100,
+                        "y": 4050,
+                        "z": 0,
+                        "width": 400,
+                        "height": 190,
+                        "lock": false,
+                        "name": "create_slash_command_option",
+                        "inputs": {
+                            "action": "3MNswfzFyf",
+                            "name": "PNPV1qbclK",
+                            "desc": "xwQOFABSCD",
+                            "options": "UW2wFDDXtT",
+                            "choices": "7U7TpWEiex"
+                        },
+                        "options": {
+                            "type": "3",
+                            "namee": "",
+                            "descc": "The name of the character description to edit",
+                            "required": "true",
+                            "autocomplete": "false"
+                        },
+                        "outputs": {
+                            "action": [
+                                "nX7kzjhrSr"
+                            ],
+                            "options": [
+                                "WGFWHSf5ir"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 2500,
+                        "y": 14500,
+                        "z": 0,
+                        "width": 330,
+                        "height": 360,
+                        "lock": false,
+                        "name": "interaction_event",
+                        "inputs": {},
+                        "options": {
+                            "type": "slash",
+                            "command": "edit",
+                            "sub": "",
+                            "group": "",
+                            "comparison": "equals"
+                        },
+                        "outputs": {
+                            "action": [
+                                "ifLGz6JaDC"
+                            ],
+                            "user": [],
+                            "member": [],
+                            "server": [],
+                            "channel": [
+                                "R5ji6oPpOJ"
+                            ],
+                            "message": [],
+                            "name": [],
+                            "subcommandname": [],
+                            "subcommandgroup": [],
+                            "interaction": [
+                                "kIrgJu5sCI",
+                                "3oVlmXv8yW"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 2900,
+                        "y": 14500,
+                        "z": 0,
+                        "width": 390,
+                        "height": 190,
+                        "lock": false,
+                        "name": "get_interaction_option",
+                        "inputs": {
+                            "action": "ifLGz6JaDC",
+                            "interaction": "kIrgJu5sCI",
+                            "name": "ii4grab2Ih"
+                        },
+                        "options": {
+                            "name": "",
+                            "get": "Text"
+                        },
+                        "outputs": {
+                            "action": [
+                                "sB6pSBENXY"
+                            ],
+                            "output": [
+                                "Oe6fgTs15O"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 3350,
+                        "y": 14500,
+                        "z": 0,
+                        "width": 410,
+                        "height": 290,
+                        "lock": false,
+                        "name": "emitter",
+                        "inputs": {
+                            "action": "sB6pSBENXY",
+                            "id": "l2GE1j6PQh",
+                            "search_value": "1UkFJuPLBu",
+                            "values": [
+                                "Oe6fgTs15O",
+                                "3oVlmXv8yW",
+                                "R5ji6oPpOJ"
+                            ]
+                        },
+                        "options": {
+                            "id": "",
+                            "restriction_type": "all",
+                            "search_type": "number",
+                            "search_value": ""
+                        },
+                        "outputs": {
+                            "action": []
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 2900,
+                        "y": 14700,
+                        "z": 0,
+                        "width": 300,
+                        "height": 90,
+                        "lock": false,
+                        "name": "text",
+                        "inputs": {},
+                        "options": {
+                            "text1": "edit-character-description"
+                        },
+                        "outputs": {
+                            "text": [
+                                [
+                                    "l2GE1j6PQh"
+                                ]
+                            ]
                         },
                         "active": true
                     }
@@ -22855,7 +23046,7 @@
                         "y": 400,
                         "z": 0,
                         "width": 300,
-                        "height": 120,
+                        "height": 250,
                         "lock": false,
                         "name": "text",
                         "inputs": {},
@@ -22863,7 +23054,10 @@
                             "text1": "add-log",
                             "text2": "context",
                             "text3": "'",
-                            "text4": "''"
+                            "text4": "''",
+                            "text5": "edit",
+                            "text6": "\"",
+                            "text7": "\"\""
                         },
                         "outputs": {
                             "text": [
@@ -22871,13 +23065,24 @@
                                     "wOkAtNa6ri"
                                 ],
                                 [
-                                    "U1Jrtix2sU"
+                                    "T7o6YLxrvJ"
                                 ],
                                 [
-                                    "75Pz5Wcrp0"
+                                    "75Pz5Wcrp0",
+                                    "GYvC9NKrOs"
                                 ],
                                 [
-                                    "NbMZKA9OAZ"
+                                    "NbMZKA9OAZ",
+                                    "0oAxC88FL8"
+                                ],
+                                [
+                                    "eaxgu8iR1u"
+                                ],
+                                [
+                                    "9EJTCOL9cQ"
+                                ],
+                                [
+                                    "kXe8f3srPE"
                                 ]
                             ]
                         },
@@ -22888,8 +23093,8 @@
                         "x": 50,
                         "y": 50,
                         "z": 0,
-                        "width": 270,
-                        "height": 330,
+                        "width": 280,
+                        "height": 360,
                         "lock": false,
                         "name": "receiver",
                         "inputs": {
@@ -22917,7 +23122,8 @@
                                 ],
                                 [
                                     "GPiElolLCX",
-                                    "OJFZmDCt1E"
+                                    "OJFZmDCt1E",
+                                    "Mjky2wyeqH"
                                 ],
                                 [
                                     "dZ6jvtHtep"
@@ -22929,7 +23135,10 @@
                                     "osVneD7z40"
                                 ],
                                 [
-                                    "gVnT5Q9dhv"
+                                    "LLxKET1i5G"
+                                ],
+                                [
+                                    "h6p5yffHyD"
                                 ]
                             ]
                         },
@@ -22957,7 +23166,8 @@
                             ],
                             "result": [
                                 "AZEe2rxRx4",
-                                "NsKBHDdRpK"
+                                "NsKBHDdRpK",
+                                "sUi6aQlwDs"
                             ]
                         },
                         "active": true
@@ -22984,7 +23194,8 @@
                             ],
                             "result": [
                                 "Wt2iplGVqB",
-                                "CQE9TUtEl8"
+                                "CQE9TUtEl8",
+                                "HWatPoGnuv"
                             ]
                         },
                         "active": true
@@ -23017,35 +23228,7 @@
                     },
                     {
                         "color": "",
-                        "x": 800,
-                        "y": 250,
-                        "z": 0,
-                        "width": 410,
-                        "height": 140,
-                        "lock": false,
-                        "name": "check_comparison",
-                        "inputs": {
-                            "action": "NmpH1YUgMm",
-                            "value1": "gVnT5Q9dhv",
-                            "value2": "U1Jrtix2sU"
-                        },
-                        "options": {
-                            "comparison_type": "equal",
-                            "value2": ""
-                        },
-                        "outputs": {
-                            "action1": [
-                                "kief0Vm8a9"
-                            ],
-                            "action2": [
-                                "CM67v2XTkN"
-                            ]
-                        },
-                        "active": true
-                    },
-                    {
-                        "color": "",
-                        "x": 1250,
+                        "x": 1350,
                         "y": 50,
                         "z": 0,
                         "width": 500,
@@ -23084,7 +23267,7 @@
                     {
                         "color": "",
                         "x": 800,
-                        "y": 50,
+                        "y": 250,
                         "z": 0,
                         "width": 400,
                         "height": 170,
@@ -23122,17 +23305,19 @@
                         "y": 950,
                         "z": 0,
                         "width": 240,
-                        "height": 180,
+                        "height": 230,
                         "lock": false,
                         "name": "merge_objects_and_actions",
                         "inputs": {
                             "action": [
                                 "g8uOjGuU9J",
-                                "DdoFXVrapQ"
+                                "DdoFXVrapQ",
+                                "0f1upfBx2f"
                             ],
                             "object": [
                                 "Qjx93eqK2h",
-                                "Ig8yTLXd8A"
+                                "Ig8yTLXd8A",
+                                "NqCCvAosOX"
                             ]
                         },
                         "options": {},
@@ -23201,8 +23386,8 @@
                     },
                     {
                         "color": "",
-                        "x": 1800,
-                        "y": 400,
+                        "x": 2200,
+                        "y": 200,
                         "z": 0,
                         "width": 290,
                         "height": 180,
@@ -23229,8 +23414,8 @@
                     },
                     {
                         "color": "",
-                        "x": 1800,
-                        "y": 600,
+                        "x": 2200,
+                        "y": 400,
                         "z": 0,
                         "width": 350,
                         "height": 120,
@@ -23251,7 +23436,7 @@
                     },
                     {
                         "color": "",
-                        "x": 1250,
+                        "x": 1350,
                         "y": 550,
                         "z": 0,
                         "width": 500,
@@ -23369,8 +23554,8 @@
                     },
                     {
                         "color": "",
-                        "x": 850,
-                        "y": 400,
+                        "x": 800,
+                        "y": 50,
                         "z": 0,
                         "width": 240,
                         "height": 180,
@@ -23389,32 +23574,35 @@
                         "options": {},
                         "outputs": {
                             "action": [
-                                "NmpH1YUgMm"
+                                "o4ZwRl8od9"
                             ],
                             "object": [
                                 "J3NxtofwlF",
-                                "T2LeidTuTv"
+                                "T2LeidTuTv",
+                                "UA9kiq67Mj"
                             ]
                         },
                         "active": true
                     },
                     {
                         "color": "",
-                        "x": 1800,
+                        "x": 1900,
                         "y": 50,
                         "z": 0,
                         "width": 240,
-                        "height": 180,
+                        "height": 230,
                         "lock": false,
                         "name": "merge_objects_and_actions",
                         "inputs": {
                             "action": [
                                 "wJzxPsFGIq",
-                                "VgiQXyOTbZ"
+                                "VgiQXyOTbZ",
+                                "iNX5ih8AZ6"
                             ],
                             "object": [
                                 "iKqoQy0JV7",
-                                "0mMPexw9Sh"
+                                "0mMPexw9Sh",
+                                "udnyDqxKCf"
                             ]
                         },
                         "options": {},
@@ -23430,8 +23618,8 @@
                     },
                     {
                         "color": "",
-                        "x": 1800,
-                        "y": 250,
+                        "x": 2200,
+                        "y": 50,
                         "z": 0,
                         "width": 350,
                         "height": 140,
@@ -23456,8 +23644,8 @@
                     },
                     {
                         "color": "",
-                        "x": 820,
-                        "y": 630,
+                        "x": 850,
+                        "y": 450,
                         "z": 0,
                         "width": 380,
                         "height": 170,
@@ -23478,7 +23666,136 @@
                             ],
                             "text": [
                                 "ePYnwXxYCN",
-                                "sMXhqTVUnV"
+                                "sMXhqTVUnV",
+                                "Y22Ygp7WVa"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 850,
+                        "y": 650,
+                        "z": 0,
+                        "width": 450,
+                        "height": 180,
+                        "lock": false,
+                        "name": "barkeep_switch_conditional",
+                        "inputs": {
+                            "action": "o4ZwRl8od9",
+                            "input": "LLxKET1i5G",
+                            "values": [
+                                "T7o6YLxrvJ",
+                                "eaxgu8iR1u"
+                            ]
+                        },
+                        "options": {
+                            "operation": "equal",
+                            "match_all": false
+                        },
+                        "outputs": {
+                            "outputs": [
+                                [
+                                    "kief0Vm8a9"
+                                ],
+                                [
+                                    "82TfAXRglh"
+                                ]
+                            ],
+                            "noMatchOutput": [
+                                "CM67v2XTkN"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 1350,
+                        "y": 950,
+                        "z": 0,
+                        "width": 500,
+                        "height": 480,
+                        "lock": false,
+                        "name": "merge_texts_advanced",
+                        "inputs": {
+                            "action": "EtPR9TNnyK",
+                            "input_text": [
+                                "UA9kiq67Mj",
+                                "HWatPoGnuv",
+                                "sUi6aQlwDs",
+                                "Y22Ygp7WVa",
+                                "Mjky2wyeqH",
+                                "VDp1bMQzao"
+                            ]
+                        },
+                        "options": {
+                            "text1": "INSERT INTO logs (\n    server_id, \n    channel_id,\n    log_content,\n    metadata,\n    user\n)\nVALUES (\n    '${text2}',\n    '${text3}',\n    '${text4}',\n    '{\n        \"Log Type\": \"${text5}\",\n        \"Old Message\": \"${text6}\"\n    }',\n    '${text1}'\n);",
+                            "utilize_escape": false
+                        },
+                        "outputs": {
+                            "action": [
+                                "iNX5ih8AZ6"
+                            ],
+                            "text": [
+                                [
+                                    "udnyDqxKCf"
+                                ]
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 850,
+                        "y": 850,
+                        "z": 0,
+                        "width": 380,
+                        "height": 170,
+                        "lock": false,
+                        "name": "replace_text",
+                        "inputs": {
+                            "action": "82TfAXRglh",
+                            "source_text": "h6p5yffHyD",
+                            "old_text": "GYvC9NKrOs",
+                            "new_text": "0oAxC88FL8"
+                        },
+                        "options": {
+                            "replacement_type": "all"
+                        },
+                        "outputs": {
+                            "action": [
+                                "4RPFKXAq0o"
+                            ],
+                            "text": [
+                                "XiSXGrXg8Y"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 850,
+                        "y": 1050,
+                        "z": 0,
+                        "width": 380,
+                        "height": 170,
+                        "lock": false,
+                        "name": "replace_text",
+                        "inputs": {
+                            "action": "4RPFKXAq0o",
+                            "source_text": "XiSXGrXg8Y",
+                            "old_text": "9EJTCOL9cQ",
+                            "new_text": "kXe8f3srPE"
+                        },
+                        "options": {
+                            "replacement_type": "all"
+                        },
+                        "outputs": {
+                            "action": [
+                                "EtPR9TNnyK"
+                            ],
+                            "text": [
+                                "VDp1bMQzao"
                             ]
                         },
                         "active": true
@@ -39285,7 +39602,7 @@
                             "result": [
                                 "v4TwBQrAtS",
                                 "Ttp1924Kw0",
-                                "Ub4CCD1mNP"
+                                "zgbtap4otG"
                             ]
                         },
                         "active": true
@@ -39517,8 +39834,8 @@
                     },
                     {
                         "color": "",
-                        "x": 5900,
-                        "y": 10100,
+                        "x": 6120,
+                        "y": 10240,
                         "z": 0,
                         "width": 410,
                         "height": 400,
@@ -41207,8 +41524,8 @@
                             ],
                             "result": [
                                 "NvYiPkQoYy",
-                                "EC10gexZqV",
-                                "9nz4w6shz8"
+                                "CxiI9Kn4yl",
+                                "MMRmaMhHeX"
                             ]
                         },
                         "active": true
@@ -41286,7 +41603,7 @@
                     {
                         "color": "",
                         "x": 4700,
-                        "y": 12600,
+                        "y": 12750,
                         "z": 0,
                         "width": 290,
                         "height": 220,
@@ -41434,7 +41751,7 @@
                         "options": {},
                         "outputs": {
                             "action1": [
-                                "5DdRdnDVLe"
+                                "fASN5HInmA"
                             ],
                             "action2": [
                                 "aCpEKwh2gx"
@@ -41582,7 +41899,7 @@
                         },
                         "options": {
                             "text1": "## ${text1}\n${text2}\n\n${text3}",
-                            "text2": "Her is some basic information about \"${text1}\", the NPC you'll be playing that the players you'll be interacting with might know:\n${text2}\nThey might also have received the following summary about you: ${text3}",
+                            "text2": "Here is some basic information about \"${text1}\", the NPC you'll be playing that the players you'll be interacting with might know:\n${text2}\nThey might also have received the following summary about you: ${text3}",
                             "utilize_escape": false
                         },
                         "outputs": {
@@ -41596,7 +41913,8 @@
                                 ],
                                 [
                                     "G7xk6lVoF2",
-                                    "yEP0bbeeq9"
+                                    "yEP0bbeeq9",
+                                    "DgPhwkcqSz"
                                 ]
                             ]
                         },
@@ -41660,7 +41978,7 @@
                     {
                         "color": "",
                         "x": 4700,
-                        "y": 12400,
+                        "y": 12550,
                         "z": 0,
                         "width": 410,
                         "height": 190,
@@ -41802,6 +42120,1651 @@
                         "options": {},
                         "outputs": {
                             "action": []
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 4700,
+                        "y": 12400,
+                        "z": 0,
+                        "width": 410,
+                        "height": 150,
+                        "lock": false,
+                        "name": "get_item_from_list",
+                        "inputs": {
+                            "action": "fASN5HInmA",
+                            "list": "CxiI9Kn4yl",
+                            "custom_position": "M5tw49FW2z"
+                        },
+                        "options": {
+                            "position_type": "first"
+                        },
+                        "outputs": {
+                            "action": [
+                                "5DdRdnDVLe"
+                            ],
+                            "value": [
+                                "9nz4w6shz8"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 50,
+                        "y": 14000,
+                        "z": 0,
+                        "width": 300,
+                        "height": 190,
+                        "lock": false,
+                        "name": "text",
+                        "inputs": {},
+                        "options": {
+                            "text1": "edit-character-description",
+                            "text2": "content",
+                            "text3": "messageID",
+                            "text4": "modal-edit-character",
+                            "text5": "ERROR message not found"
+                        },
+                        "outputs": {
+                            "text": [
+                                [
+                                    "XWjrX6zJyt"
+                                ],
+                                [
+                                    "M75DjuGuZB"
+                                ],
+                                [
+                                    "MAQxR2DVih"
+                                ],
+                                [
+                                    "yIb3g0HQkK"
+                                ],
+                                [
+                                    "u9wlo5vZ0V"
+                                ]
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 50,
+                        "y": 13800,
+                        "z": 0,
+                        "width": 270,
+                        "height": 180,
+                        "lock": false,
+                        "name": "receiver",
+                        "inputs": {
+                            "id": "XWjrX6zJyt"
+                        },
+                        "options": {},
+                        "outputs": {
+                            "action": [
+                                "9Ss5A2OX9F"
+                            ],
+                            "values": [
+                                [
+                                    "kiFruw6k2c"
+                                ],
+                                [
+                                    "JrM811uChW",
+                                    "quLWhqZCjY",
+                                    "h1Oml3LMPp"
+                                ],
+                                [
+                                    "vxNrQ0zInr"
+                                ]
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 1350,
+                        "y": 13800,
+                        "z": 0,
+                        "width": 370,
+                        "height": 140,
+                        "lock": false,
+                        "name": "get_message_info",
+                        "inputs": {
+                            "action": "1U8RnUj382",
+                            "message": "781EIXD81h"
+                        },
+                        "options": {
+                            "message_info": "5"
+                        },
+                        "outputs": {
+                            "action": [
+                                "Fr4CUsy9so"
+                            ],
+                            "result": [
+                                "mEVcPbV2be"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 1750,
+                        "y": 13800,
+                        "z": 0,
+                        "width": 350,
+                        "height": 120,
+                        "lock": false,
+                        "name": "transform_value",
+                        "inputs": {
+                            "action": "Fr4CUsy9so",
+                            "value": "mEVcPbV2be"
+                        },
+                        "options": {
+                            "transformation_type": "text"
+                        },
+                        "outputs": {
+                            "action": [
+                                "AqEp4OydQg"
+                            ],
+                            "result": [
+                                "ninZQkRymX"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 1350,
+                        "y": 14050,
+                        "z": 0,
+                        "width": 370,
+                        "height": 140,
+                        "lock": false,
+                        "name": "get_message_info",
+                        "inputs": {
+                            "action": "AqEp4OydQg",
+                            "message": "w4VZVP26RX"
+                        },
+                        "options": {
+                            "message_info": "15"
+                        },
+                        "outputs": {
+                            "action": [
+                                "RmYzR1iaZh"
+                            ],
+                            "result": [
+                                "85nTSykpSa"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 1750,
+                        "y": 14050,
+                        "z": 0,
+                        "width": 350,
+                        "height": 120,
+                        "lock": false,
+                        "name": "transform_value",
+                        "inputs": {
+                            "action": "RmYzR1iaZh",
+                            "value": "85nTSykpSa"
+                        },
+                        "options": {
+                            "transformation_type": "text"
+                        },
+                        "outputs": {
+                            "action": [
+                                "IqisV3D5h7"
+                            ],
+                            "result": [
+                                "f8fg4FijXZ"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 2600,
+                        "y": 13800,
+                        "z": 0,
+                        "width": 470,
+                        "height": 240,
+                        "lock": false,
+                        "name": "label_component",
+                        "inputs": {
+                            "modal_component": "hsOq6CWtUH"
+                        },
+                        "options": {
+                            "show_inputs": false,
+                            "label": "Content",
+                            "description": "The content to edit."
+                        },
+                        "outputs": {
+                            "label": [
+                                "BYJy8yoot6"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 2600,
+                        "y": 14050,
+                        "z": 0,
+                        "width": 470,
+                        "height": 240,
+                        "lock": false,
+                        "name": "label_component",
+                        "inputs": {
+                            "modal_component": "nt5yzrpiEv"
+                        },
+                        "options": {
+                            "show_inputs": false,
+                            "label": "Message ID (DO NOT ALTER)",
+                            "description": "Back end data to edit message. LEAVE ALONE!"
+                        },
+                        "outputs": {
+                            "label": [
+                                "3foOX50Hvi"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 3100,
+                        "y": 13800,
+                        "z": 0,
+                        "width": 380,
+                        "height": 300,
+                        "lock": false,
+                        "name": "create_modal",
+                        "inputs": {
+                            "action": "PaGcxhI6bq",
+                            "interaction": "JrM811uChW",
+                            "customid": "yIb3g0HQkK",
+                            "title": "gXJntfV7X0",
+                            "label_textDisplay_1": "BYJy8yoot6",
+                            "label_textDisplay_2": "3foOX50Hvi",
+                            "label_textDisplay_3": "H7lqd8PmT0",
+                            "label_textDisplay_4": "6oxDmJIfA7",
+                            "label_textDisplay_5": "C1VWZbM1Wq"
+                        },
+                        "options": {
+                            "customid": "",
+                            "title": "Edit Character"
+                        },
+                        "outputs": {
+                            "action": []
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 50,
+                        "y": 14500,
+                        "z": 0,
+                        "width": 330,
+                        "height": 360,
+                        "lock": false,
+                        "name": "interaction_event",
+                        "inputs": {},
+                        "options": {
+                            "type": "modal",
+                            "id": "modal-edit-character",
+                            "comparison": "equals"
+                        },
+                        "outputs": {
+                            "action": [
+                                "F0X8xaMof5"
+                            ],
+                            "user": [
+                                "hqnme7nfrl"
+                            ],
+                            "member": [
+                                "JetrrkfepW"
+                            ],
+                            "server": [
+                                "JW9XKUumjl",
+                                "LVCpqYKJ7o"
+                            ],
+                            "channel": [
+                                "0tuST1pcja",
+                                "ag4XbLz66U",
+                                "hShyTAc1Bd"
+                            ],
+                            "customid": [],
+                            "interaction": [
+                                "c4RUQItPGY",
+                                "byMODr2kdp",
+                                "96zPV6drNy"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 750,
+                        "y": 15500,
+                        "z": 0,
+                        "width": 480,
+                        "height": 290,
+                        "lock": false,
+                        "name": "send_message_multi",
+                        "inputs": {
+                            "action": "tL74sy7QVl",
+                            "interaction": "c4RUQItPGY",
+                            "content": "hu62l8j9vX",
+                            "embeds": [
+                                "cb5yuJ6cje"
+                            ],
+                            "components": [
+                                "beJjHlkGyD"
+                            ],
+                            "files": [
+                                "LvhmJqHpRW"
+                            ],
+                            "ephemeral": "MRel7kMiS1"
+                        },
+                        "options": {
+                            "type": "int_reply",
+                            "ephemeral": true,
+                            "splittext": false,
+                            "use-componentsv2": false
+                        },
+                        "outputs": {
+                            "action": [],
+                            "interaction": [],
+                            "message": [],
+                            "action_error": [],
+                            "error": []
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 750,
+                        "y": 15300,
+                        "z": 0,
+                        "width": 410,
+                        "height": 190,
+                        "lock": false,
+                        "name": "merge_texts_advanced",
+                        "inputs": {
+                            "action": "ieFmqjFxhY",
+                            "input_text": [
+                                "HwtVsymewE"
+                            ]
+                        },
+                        "options": {
+                            "text1": "ERROR: ${text1}",
+                            "utilize_escape": false
+                        },
+                        "outputs": {
+                            "action": [
+                                "tL74sy7QVl"
+                            ],
+                            "text": [
+                                [
+                                    "hu62l8j9vX"
+                                ]
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 750,
+                        "y": 15000,
+                        "z": 0,
+                        "width": 350,
+                        "height": 140,
+                        "lock": false,
+                        "name": "convert_object_to_text_stringify",
+                        "inputs": {
+                            "action": "hCiwLgvHxC",
+                            "object": "2ovHxJOUv3"
+                        },
+                        "options": {
+                            "spaces": 0
+                        },
+                        "outputs": {
+                            "action": [
+                                "xknBgXatCR"
+                            ],
+                            "text": [
+                                "ZH6WLt266o",
+                                "HwtVsymewE"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 750,
+                        "y": 15150,
+                        "z": 0,
+                        "width": 350,
+                        "height": 120,
+                        "lock": false,
+                        "name": "dbb_console_log",
+                        "inputs": {
+                            "action": "xknBgXatCR",
+                            "value": "ZH6WLt266o"
+                        },
+                        "options": {
+                            "type": "WARN",
+                            "value": ""
+                        },
+                        "outputs": {
+                            "action": [
+                                "ieFmqjFxhY"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 450,
+                        "y": 15000,
+                        "z": 0,
+                        "width": 240,
+                        "height": 490,
+                        "lock": false,
+                        "name": "merge_objects_and_actions",
+                        "inputs": {
+                            "action": [
+                                "vfHNIJOrgt",
+                                "YO8KWTVQ7B",
+                                "ZndTbgTCeO",
+                                "qVYGV8k0tU",
+                                "bDSpCtR2aR",
+                                "hdspE4hHvB",
+                                "qq4dByctxZ",
+                                "deNrPUjrHc"
+                            ],
+                            "object": [
+                                "X3IT20XXNQ",
+                                "xSo1EFwu4g",
+                                "Zv9eyJ2xaa",
+                                "7dkwrVFnpi",
+                                "2EF8mJ3UjG",
+                                "ulDpV7EvDw",
+                                "X1esZi9Xyi",
+                                "vfIf4Ek4Zu"
+                            ]
+                        },
+                        "options": {},
+                        "outputs": {
+                            "action": [
+                                "hCiwLgvHxC"
+                            ],
+                            "object": [
+                                "2ovHxJOUv3"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 1450,
+                        "y": 15050,
+                        "z": 0,
+                        "width": 380,
+                        "height": 140,
+                        "lock": false,
+                        "name": "barkeep_activated_input",
+                        "inputs": {
+                            "action": "2611ztJwty"
+                        },
+                        "options": {
+                            "input_type": "text",
+                            "text": "Context channel not linked"
+                        },
+                        "outputs": {
+                            "action": [
+                                "YO8KWTVQ7B"
+                            ],
+                            "value": [
+                                "xSo1EFwu4g"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 900,
+                        "y": 14500,
+                        "z": 0,
+                        "width": 500,
+                        "height": 260,
+                        "lock": false,
+                        "name": "merge_texts_advanced",
+                        "inputs": {
+                            "action": "CGJkRqoWu7",
+                            "input_text": [
+                                "pkyuZ6qOqZ",
+                                "Zolbh7c0jf",
+                                "ET0FQS4iLo"
+                            ]
+                        },
+                        "options": {
+                            "text1": "SELECT ${text3}\nFROM character_context\nWHERE server_id = '${text1}'\n  AND context_channel_id = '${text2}'\nLIMIT 1;",
+                            "utilize_escape": false
+                        },
+                        "outputs": {
+                            "action": [
+                                "KcsGH6agcN"
+                            ],
+                            "text": [
+                                [
+                                    "ZrdYRz9f3t"
+                                ]
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 1450,
+                        "y": 15350,
+                        "z": 0,
+                        "width": 260,
+                        "height": 150,
+                        "lock": false,
+                        "name": "get_property_from_object",
+                        "inputs": {
+                            "action": "mKDBJWjvNU",
+                            "object": "a03F4N7xdm",
+                            "key": [
+                                "HQHIpyaLCE"
+                            ]
+                        },
+                        "options": {},
+                        "outputs": {
+                            "action": [
+                                "REMbpdyKqt"
+                            ],
+                            "values": [
+                                [
+                                    "eUAbs14r2V"
+                                ]
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 1450,
+                        "y": 15200,
+                        "z": 0,
+                        "width": 410,
+                        "height": 150,
+                        "lock": false,
+                        "name": "get_item_from_list",
+                        "inputs": {
+                            "action": "w4oQAn9Qes",
+                            "list": "UKFi1C27Le",
+                            "custom_position": "OAjSgDH2Sd"
+                        },
+                        "options": {
+                            "position_type": "first"
+                        },
+                        "outputs": {
+                            "action": [
+                                "mKDBJWjvNU"
+                            ],
+                            "value": [
+                                "a03F4N7xdm"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 1450,
+                        "y": 14500,
+                        "z": 0,
+                        "width": 290,
+                        "height": 180,
+                        "lock": false,
+                        "name": "database_query",
+                        "inputs": {
+                            "action": "KcsGH6agcN",
+                            "query": "ZrdYRz9f3t"
+                        },
+                        "options": {},
+                        "outputs": {
+                            "action": [
+                                "COw2dglFQJ"
+                            ],
+                            "erroraction": [
+                                "vfHNIJOrgt"
+                            ],
+                            "response": [
+                                "FdcH41aAtP",
+                                "UKFi1C27Le"
+                            ],
+                            "errormsg": [
+                                "X3IT20XXNQ"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 1450,
+                        "y": 14700,
+                        "z": 0,
+                        "width": 350,
+                        "height": 140,
+                        "lock": false,
+                        "name": "convert_object_to_text_stringify",
+                        "inputs": {
+                            "action": "COw2dglFQJ",
+                            "object": "FdcH41aAtP"
+                        },
+                        "options": {
+                            "spaces": 0
+                        },
+                        "outputs": {
+                            "action": [
+                                "laclUxpEkV"
+                            ],
+                            "text": [
+                                "xtnd2WroYv"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 1450,
+                        "y": 14850,
+                        "z": 0,
+                        "width": 410,
+                        "height": 190,
+                        "lock": false,
+                        "name": "check_comparison",
+                        "inputs": {
+                            "action": "laclUxpEkV",
+                            "value1": "xtnd2WroYv",
+                            "value2": "gS45k6KwDd"
+                        },
+                        "options": {
+                            "comparison_type": "not_equal",
+                            "value2": "[]"
+                        },
+                        "outputs": {
+                            "action1": [
+                                "w4oQAn9Qes"
+                            ],
+                            "action2": [
+                                "2611ztJwty"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 900,
+                        "y": 14800,
+                        "z": 0,
+                        "width": 320,
+                        "height": 140,
+                        "lock": false,
+                        "name": "text",
+                        "inputs": {},
+                        "options": {
+                            "text1": "channel_id",
+                            "text2": "openai_conversation_id"
+                        },
+                        "outputs": {
+                            "text": [
+                                [
+                                    "HQHIpyaLCE",
+                                    "ET0FQS4iLo"
+                                ],
+                                [
+                                    "QXAWicvXrm",
+                                    "Sr86IuH53o"
+                                ]
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 2400,
+                        "y": 15050,
+                        "z": 0,
+                        "width": 380,
+                        "height": 140,
+                        "lock": false,
+                        "name": "barkeep_activated_input",
+                        "inputs": {
+                            "action": "8MwPUZ5Ng9"
+                        },
+                        "options": {
+                            "input_type": "text",
+                            "text": "Couldn't find conversation ID"
+                        },
+                        "outputs": {
+                            "action": [
+                                "qVYGV8k0tU"
+                            ],
+                            "value": [
+                                "7dkwrVFnpi"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 1850,
+                        "y": 14500,
+                        "z": 0,
+                        "width": 500,
+                        "height": 220,
+                        "lock": false,
+                        "name": "merge_texts_advanced",
+                        "inputs": {
+                            "action": "REMbpdyKqt",
+                            "input_text": [
+                                "gKJhQq6EU8",
+                                "eUAbs14r2V",
+                                "QXAWicvXrm"
+                            ]
+                        },
+                        "options": {
+                            "text1": "SELECT ${text3}\nFROM conversation_contexts\nWHERE server_id = '${text1}'\n  AND channel_id = '${text2}'\nLIMIT 1;",
+                            "utilize_escape": false
+                        },
+                        "outputs": {
+                            "action": [
+                                "9bzBs2Swgc"
+                            ],
+                            "text": [
+                                [
+                                    "srz8bnKJpw"
+                                ]
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 2400,
+                        "y": 14850,
+                        "z": 0,
+                        "width": 410,
+                        "height": 190,
+                        "lock": false,
+                        "name": "check_comparison",
+                        "inputs": {
+                            "action": "QH2MeSZF13",
+                            "value1": "pPFVGTkEyJ",
+                            "value2": "WDqNPD81tc"
+                        },
+                        "options": {
+                            "comparison_type": "not_equal",
+                            "value2": "[]"
+                        },
+                        "outputs": {
+                            "action1": [
+                                "6OckwVJAvY"
+                            ],
+                            "action2": [
+                                "8MwPUZ5Ng9"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 2400,
+                        "y": 14700,
+                        "z": 0,
+                        "width": 350,
+                        "height": 140,
+                        "lock": false,
+                        "name": "convert_object_to_text_stringify",
+                        "inputs": {
+                            "action": "z8TILefyy6",
+                            "object": "6SwOPNFs1q"
+                        },
+                        "options": {
+                            "spaces": 0
+                        },
+                        "outputs": {
+                            "action": [
+                                "QH2MeSZF13"
+                            ],
+                            "text": [
+                                "pPFVGTkEyJ"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 2400,
+                        "y": 14500,
+                        "z": 0,
+                        "width": 290,
+                        "height": 180,
+                        "lock": false,
+                        "name": "database_query",
+                        "inputs": {
+                            "action": "9bzBs2Swgc",
+                            "query": "srz8bnKJpw"
+                        },
+                        "options": {},
+                        "outputs": {
+                            "action": [
+                                "z8TILefyy6"
+                            ],
+                            "erroraction": [
+                                "ZndTbgTCeO"
+                            ],
+                            "response": [
+                                "6SwOPNFs1q",
+                                "R6bNvLCwBH"
+                            ],
+                            "errormsg": [
+                                "Zv9eyJ2xaa"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 2400,
+                        "y": 15200,
+                        "z": 0,
+                        "width": 410,
+                        "height": 150,
+                        "lock": false,
+                        "name": "get_item_from_list",
+                        "inputs": {
+                            "action": "6OckwVJAvY",
+                            "list": "R6bNvLCwBH",
+                            "custom_position": "FnY5Yj158b"
+                        },
+                        "options": {
+                            "position_type": "first"
+                        },
+                        "outputs": {
+                            "action": [
+                                "ynIq9qhAKp"
+                            ],
+                            "value": [
+                                "0jFcRCwC2y"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 2400,
+                        "y": 15350,
+                        "z": 0,
+                        "width": 260,
+                        "height": 150,
+                        "lock": false,
+                        "name": "get_property_from_object",
+                        "inputs": {
+                            "action": "ynIq9qhAKp",
+                            "object": "0jFcRCwC2y",
+                            "key": [
+                                "Sr86IuH53o"
+                            ]
+                        },
+                        "options": {},
+                        "outputs": {
+                            "action": [
+                                "bhK2HISHXt"
+                            ],
+                            "values": [
+                                [
+                                    "XsEJXgbOsr"
+                                ]
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 450,
+                        "y": 14800,
+                        "z": 0,
+                        "width": 390,
+                        "height": 140,
+                        "lock": false,
+                        "name": "get_text_channel_info",
+                        "inputs": {
+                            "action": "MUVdNgW3qq",
+                            "text_channel": "0tuST1pcja"
+                        },
+                        "options": {
+                            "text_channel_info": "5"
+                        },
+                        "outputs": {
+                            "action": [
+                                "CGJkRqoWu7"
+                            ],
+                            "result": [
+                                "Zolbh7c0jf"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 450,
+                        "y": 14650,
+                        "z": 0,
+                        "width": 350,
+                        "height": 140,
+                        "lock": false,
+                        "name": "get_server_info",
+                        "inputs": {
+                            "action": "f2QIKzc1Cm",
+                            "server": "JW9XKUumjl"
+                        },
+                        "options": {
+                            "server_info": "17"
+                        },
+                        "outputs": {
+                            "action": [
+                                "MUVdNgW3qq"
+                            ],
+                            "result": [
+                                "pkyuZ6qOqZ",
+                                "gKJhQq6EU8"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 2050,
+                        "y": 14750,
+                        "z": 0,
+                        "width": 300,
+                        "height": 120,
+                        "lock": false,
+                        "name": "text",
+                        "inputs": {},
+                        "options": {
+                            "text1": "content",
+                            "text2": "messageID"
+                        },
+                        "outputs": {
+                            "text": [
+                                [
+                                    "9TzlcawjDV"
+                                ],
+                                [
+                                    "TS0KqeueCS"
+                                ]
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 2850,
+                        "y": 14500,
+                        "z": 0,
+                        "width": 430,
+                        "height": 190,
+                        "lock": false,
+                        "name": "get_modal_field_value",
+                        "inputs": {
+                            "action": "bhK2HISHXt",
+                            "interaction": "96zPV6drNy",
+                            "customid": "9TzlcawjDV"
+                        },
+                        "options": {
+                            "customid": "",
+                            "type": "textinput"
+                        },
+                        "outputs": {
+                            "action": [
+                                "pItDo5iKbT"
+                            ],
+                            "result": [
+                                "DIIJtnWhll",
+                                "6K1sCRhfOJ"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 2850,
+                        "y": 14700,
+                        "z": 0,
+                        "width": 430,
+                        "height": 190,
+                        "lock": false,
+                        "name": "get_modal_field_value",
+                        "inputs": {
+                            "action": "pItDo5iKbT",
+                            "interaction": "byMODr2kdp",
+                            "customid": "TS0KqeueCS"
+                        },
+                        "options": {
+                            "customid": "",
+                            "type": "textinput"
+                        },
+                        "outputs": {
+                            "action": [
+                                "ITzRI4RLoG"
+                            ],
+                            "result": [
+                                "E5k2l4H9pE"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 2850,
+                        "y": 14900,
+                        "z": 0,
+                        "width": 410,
+                        "height": 140,
+                        "lock": false,
+                        "name": "find_message",
+                        "inputs": {
+                            "action": "ITzRI4RLoG",
+                            "channel": "ag4XbLz66U",
+                            "search_value": "E5k2l4H9pE"
+                        },
+                        "options": {
+                            "find_message_by": "id"
+                        },
+                        "outputs": {
+                            "action": [
+                                "Sdqlu67pYf"
+                            ],
+                            "message": [
+                                "I45TxjgEJh",
+                                "QH1q7nVlGf"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 4750,
+                        "y": 14500,
+                        "z": 0,
+                        "width": 260,
+                        "height": 180,
+                        "lock": false,
+                        "name": "edit_message",
+                        "inputs": {
+                            "action": "GFIwi9T0Oa",
+                            "message": "I45TxjgEJh",
+                            "message_text": "DIIJtnWhll",
+                            "message_embed": "HN9vdI0WTw"
+                        },
+                        "options": {},
+                        "outputs": {
+                            "action": [
+                                "ZMM92bHmlA"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 3350,
+                        "y": 14500,
+                        "z": 0,
+                        "width": 500,
+                        "height": 380,
+                        "lock": false,
+                        "name": "merge_texts_advanced",
+                        "inputs": {
+                            "action": "1OwaSB4XBx",
+                            "input_text": [
+                                "CjTAX5s7iW",
+                                "SiUKpLzQfs",
+                                "6K1sCRhfOJ"
+                            ]
+                        },
+                        "options": {
+                            "text1": "The information about ${text1} has been edited.\nThis is the old information you received: '''${text2}'''\nPlease update it with this new information (the first line is the name they go by): '''${text3}'''",
+                            "utilize_escape": false
+                        },
+                        "outputs": {
+                            "action": [
+                                "ggMGyceBMM"
+                            ],
+                            "text": [
+                                [
+                                    "QX7DbnF0iZ"
+                                ]
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 2850,
+                        "y": 15050,
+                        "z": 0,
+                        "width": 370,
+                        "height": 140,
+                        "lock": false,
+                        "name": "get_message_info",
+                        "inputs": {
+                            "action": "Sdqlu67pYf",
+                            "message": "QH1q7nVlGf"
+                        },
+                        "options": {
+                            "message_info": "5"
+                        },
+                        "outputs": {
+                            "action": [
+                                "1OwaSB4XBx"
+                            ],
+                            "result": [
+                                "SiUKpLzQfs",
+                                "VXEGtEhBID"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 450,
+                        "y": 14500,
+                        "z": 0,
+                        "width": 360,
+                        "height": 140,
+                        "lock": false,
+                        "name": "get_member_info",
+                        "inputs": {
+                            "action": "F0X8xaMof5",
+                            "member": "JetrrkfepW"
+                        },
+                        "options": {
+                            "member_info": "7"
+                        },
+                        "outputs": {
+                            "action": [
+                                "f2QIKzc1Cm"
+                            ],
+                            "result": [
+                                "CjTAX5s7iW"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 3350,
+                        "y": 14900,
+                        "z": 0,
+                        "width": 300,
+                        "height": 250,
+                        "lock": false,
+                        "name": "text",
+                        "inputs": {},
+                        "options": {
+                            "text1": "API_KEY",
+                            "text2": "ORGANIZATION_ID",
+                            "text3": "Character Update",
+                            "text4": "User information",
+                            "text5": "add-log",
+                            "text6": "character-context",
+                            "text7": "edit"
+                        },
+                        "outputs": {
+                            "text": [
+                                [
+                                    "zjOTZe7CLg"
+                                ],
+                                [
+                                    "SSHWcyhxk4"
+                                ],
+                                [
+                                    "3s0Q4PKjaM"
+                                ],
+                                [
+                                    "t9gckB7GOc"
+                                ],
+                                [
+                                    "Z305GbNtrN"
+                                ],
+                                [
+                                    "vwEuZDiWpb"
+                                ],
+                                [
+                                    "bOA5c4kOgY"
+                                ]
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 3900,
+                        "y": 14500,
+                        "z": 0,
+                        "width": 450,
+                        "height": 170,
+                        "lock": false,
+                        "name": "barkeep_read_env_v2",
+                        "inputs": {
+                            "action": "ggMGyceBMM",
+                            "data_folder": "EtwD6ud7Bu",
+                            "variable_name": "zjOTZe7CLg"
+                        },
+                        "options": {
+                            "variable_name": ""
+                        },
+                        "outputs": {
+                            "action": [
+                                "uJdNo3qyuZ"
+                            ],
+                            "erroraction": [
+                                "bDSpCtR2aR"
+                            ],
+                            "value": [
+                                "b0nYlFknUJ"
+                            ],
+                            "errormsg": [
+                                "2EF8mJ3UjG"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 3900,
+                        "y": 14700,
+                        "z": 0,
+                        "width": 450,
+                        "height": 170,
+                        "lock": false,
+                        "name": "barkeep_read_env_v2",
+                        "inputs": {
+                            "action": "uJdNo3qyuZ",
+                            "data_folder": "98JUZyRvuq",
+                            "variable_name": "SSHWcyhxk4"
+                        },
+                        "options": {
+                            "variable_name": ""
+                        },
+                        "outputs": {
+                            "action": [
+                                "AHwQpRF3SB"
+                            ],
+                            "erroraction": [
+                                "hdspE4hHvB"
+                            ],
+                            "value": [
+                                "X3gKbCK2T2",
+                                "TlBWb00iqW"
+                            ],
+                            "errormsg": [
+                                "ulDpV7EvDw"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 4400,
+                        "y": 14500,
+                        "z": 0,
+                        "width": 320,
+                        "height": 290,
+                        "lock": false,
+                        "name": "barkeep_conversation_context",
+                        "inputs": {
+                            "action": "AHwQpRF3SB",
+                            "api_key": "b0nYlFknUJ",
+                            "organization_id": "X3gKbCK2T2",
+                            "conversation_id": "XsEJXgbOsr",
+                            "context": "TlBWb00iqW",
+                            "context_type": "3s0Q4PKjaM",
+                            "source": "t9gckB7GOc"
+                        },
+                        "options": {},
+                        "outputs": {
+                            "action": [
+                                "GFIwi9T0Oa"
+                            ],
+                            "erroraction": [
+                                "qq4dByctxZ"
+                            ],
+                            "openai_conversation_id": [],
+                            "openai_item_id": [],
+                            "context_data": [],
+                            "conversation_created": [],
+                            "errormsg": [
+                                "X1esZi9Xyi"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 5050,
+                        "y": 14500,
+                        "z": 0,
+                        "width": 410,
+                        "height": 420,
+                        "lock": false,
+                        "name": "emitter",
+                        "inputs": {
+                            "action": "ZMM92bHmlA",
+                            "id": "Z305GbNtrN",
+                            "search_value": "dJ2me5ZP4H",
+                            "values": [
+                                "hqnme7nfrl",
+                                "LVCpqYKJ7o",
+                                "hShyTAc1Bd",
+                                "QX7DbnF0iZ",
+                                "vwEuZDiWpb",
+                                "hiiZOyHyS6",
+                                "fyaBgxvj8b",
+                                "VOR2xdhJwE",
+                                "bOA5c4kOgY",
+                                "VXEGtEhBID"
+                            ]
+                        },
+                        "options": {
+                            "id": "",
+                            "restriction_type": "all",
+                            "search_type": "number",
+                            "search_value": ""
+                        },
+                        "outputs": {
+                            "action": []
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 400,
+                        "y": 13950,
+                        "z": 0,
+                        "width": 390,
+                        "height": 140,
+                        "lock": false,
+                        "name": "get_text_channel_info",
+                        "inputs": {
+                            "action": "K6uYFU9rhI",
+                            "text_channel": "vxNrQ0zInr"
+                        },
+                        "options": {
+                            "text_channel_info": "11"
+                        },
+                        "outputs": {
+                            "action": [
+                                "grMb3pD7CJ"
+                            ],
+                            "result": [
+                                "MGGM2RXkQ3",
+                                "XTIHimyRN6",
+                                "XcHkxCjKKG"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 2150,
+                        "y": 13800,
+                        "z": 0,
+                        "width": 400,
+                        "height": 240,
+                        "lock": false,
+                        "name": "barkeep_modal_text_input",
+                        "inputs": {
+                            "action": "IqisV3D5h7",
+                            "pvalue": "ninZQkRymX",
+                            "id_custom": "M75DjuGuZB"
+                        },
+                        "options": {
+                            "placeholder": "",
+                            "value": "",
+                            "style": "2",
+                            "min_length": 0,
+                            "max_length": 0,
+                            "required": true,
+                            "custom_id": ""
+                        },
+                        "outputs": {
+                            "action": [
+                                "NE3l5lpJ7R"
+                            ],
+                            "text_input": [
+                                "hsOq6CWtUH"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 2150,
+                        "y": 14050,
+                        "z": 0,
+                        "width": 400,
+                        "height": 240,
+                        "lock": false,
+                        "name": "barkeep_modal_text_input",
+                        "inputs": {
+                            "action": "NE3l5lpJ7R",
+                            "pvalue": "f8fg4FijXZ",
+                            "id_custom": "MAQxR2DVih"
+                        },
+                        "options": {
+                            "placeholder": "",
+                            "value": "",
+                            "style": "2",
+                            "min_length": 0,
+                            "max_length": 0,
+                            "required": true,
+                            "custom_id": ""
+                        },
+                        "outputs": {
+                            "action": [
+                                "PaGcxhI6bq"
+                            ],
+                            "text_input": [
+                                "nt5yzrpiEv"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 3500,
+                        "y": 13800,
+                        "z": 0,
+                        "width": 480,
+                        "height": 290,
+                        "lock": false,
+                        "name": "send_message_multi",
+                        "inputs": {
+                            "action": "fFGPHE2oSs",
+                            "interaction": "quLWhqZCjY",
+                            "content": "u9wlo5vZ0V",
+                            "embeds": [
+                                "sFKqEhXLWg"
+                            ],
+                            "components": [
+                                "qbn5Od0l77"
+                            ],
+                            "files": [
+                                "uz8yVurMbs"
+                            ],
+                            "ephemeral": "BRF3CJyLHg"
+                        },
+                        "options": {
+                            "type": "int_reply",
+                            "ephemeral": true,
+                            "splittext": false,
+                            "use-componentsv2": false
+                        },
+                        "outputs": {
+                            "action": [],
+                            "interaction": [],
+                            "message": [],
+                            "action_error": [],
+                            "error": []
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 400,
+                        "y": 13800,
+                        "z": 0,
+                        "width": 410,
+                        "height": 150,
+                        "lock": false,
+                        "name": "merge_texts_advanced",
+                        "inputs": {
+                            "action": "9Ss5A2OX9F",
+                            "input_text": [
+                                "kiFruw6k2c"
+                            ]
+                        },
+                        "options": {
+                            "text1": "## ${text1}",
+                            "utilize_escape": false
+                        },
+                        "outputs": {
+                            "action": [
+                                "K6uYFU9rhI"
+                            ],
+                            "text": [
+                                [
+                                    "6im3xcBZgn",
+                                    "mq2jx3oN8k",
+                                    "n7s824GOzs"
+                                ]
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 850,
+                        "y": 13800,
+                        "z": 0,
+                        "width": 430,
+                        "height": 190,
+                        "lock": false,
+                        "name": "barkeep_find_message",
+                        "inputs": {
+                            "action": "grMb3pD7CJ",
+                            "messages": "XcHkxCjKKG",
+                            "prefix": "n7s824GOzs"
+                        },
+                        "options": {
+                            "pprefix": ""
+                        },
+                        "outputs": {
+                            "match": [
+                                "1U8RnUj382"
+                            ],
+                            "noMatch": [
+                                "fFGPHE2oSs"
+                            ],
+                            "message": [
+                                "781EIXD81h",
+                                "w4VZVP26RX"
+                            ],
+                            "error": [
+                                "GhvVAyXlrg"
+                            ],
+                            "errorMessage": [
+                                "pdgu5tlAzq"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 4000,
+                        "y": 13800,
+                        "z": 0,
+                        "width": 480,
+                        "height": 290,
+                        "lock": false,
+                        "name": "send_message_multi",
+                        "inputs": {
+                            "action": "OQgWT6Hsye",
+                            "interaction": "h1Oml3LMPp",
+                            "content": "WejDRdalhS",
+                            "embeds": [
+                                "ItRo07FEcr"
+                            ],
+                            "components": [
+                                "gfI03Gcl5M"
+                            ],
+                            "files": [
+                                "UlBA86Py7o"
+                            ],
+                            "ephemeral": "72mSNLm7n0"
+                        },
+                        "options": {
+                            "type": "int_reply",
+                            "ephemeral": true,
+                            "splittext": false,
+                            "use-componentsv2": false
+                        },
+                        "outputs": {
+                            "action": [],
+                            "interaction": [],
+                            "message": [],
+                            "action_error": [],
+                            "error": []
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 850,
+                        "y": 14000,
+                        "z": 0,
+                        "width": 410,
+                        "height": 190,
+                        "lock": false,
+                        "name": "merge_texts_advanced",
+                        "inputs": {
+                            "action": "GhvVAyXlrg",
+                            "input_text": [
+                                "pdgu5tlAzq"
+                            ]
+                        },
+                        "options": {
+                            "text1": "ERROR: ${text1}",
+                            "utilize_escape": false
+                        },
+                        "outputs": {
+                            "action": [
+                                "OQgWT6Hsye"
+                            ],
+                            "text": [
+                                [
+                                    "WejDRdalhS"
+                                ]
+                            ]
                         },
                         "active": true
                     }

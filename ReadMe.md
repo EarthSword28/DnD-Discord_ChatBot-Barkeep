@@ -31,11 +31,13 @@ This bot is designed for personal use insteat of commercial use, so some of its 
 
 ``/context-link <channel>``   (Admin command)   Link the "Who's Who" channel to the RP channel. (Must be used in context channel.) ``channel``: The RP channel to link the "Who's Who" channel to.
 
-``/character``                                  Call a modal to add the character description to the AI conversation.
+``/character``                Call a modal to add the character description to the AI conversation.
 
-``/npc``                                        Call a modal to add the NPC description to the AI conversation.
+``/npc``                      Call a modal to add the NPC description to the AI conversation.
 
-``/display``                                    Call a modal to add the Bot NPC description to the AI conversation.
+``/barkeep``                  Call a modal to add the Bot NPC description to the AI conversation.
+
+``/edit <character>``         Call a modal to edit an earlier character or NPC description and update the AI conversation. ``character``: The Name of the character to edit. (Must be the exact name given in the earlier message.)
 
 
 ### Prefix Commands
