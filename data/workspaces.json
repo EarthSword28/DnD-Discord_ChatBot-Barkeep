@@ -23662,12 +23662,11 @@
                         },
                         "outputs": {
                             "action": [
-                                "6hud5OWfkw"
+                                "HfHzpZoALQ"
                             ],
                             "text": [
-                                "ePYnwXxYCN",
-                                "sMXhqTVUnV",
-                                "Y22Ygp7WVa"
+                                "P0ZEjQZBkA",
+                                "9yJ7wHpAca"
                             ]
                         },
                         "active": true
@@ -23675,7 +23674,7 @@
                     {
                         "color": "",
                         "x": 850,
-                        "y": 650,
+                        "y": 1350,
                         "z": 0,
                         "width": 450,
                         "height": 180,
@@ -23747,7 +23746,7 @@
                     {
                         "color": "",
                         "x": 850,
-                        "y": 850,
+                        "y": 800,
                         "z": 0,
                         "width": 380,
                         "height": 170,
@@ -23775,7 +23774,7 @@
                     {
                         "color": "",
                         "x": 850,
-                        "y": 1050,
+                        "y": 1000,
                         "z": 0,
                         "width": 380,
                         "height": 170,
@@ -23792,9 +23791,66 @@
                         },
                         "outputs": {
                             "action": [
-                                "EtPR9TNnyK"
+                                "mElhlwbcgL"
                             ],
                             "text": [
+                                "2CeMzn9llw",
+                                "FCc3JSLWJZ"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 850,
+                        "y": 650,
+                        "z": 0,
+                        "width": 370,
+                        "height": 140,
+                        "lock": false,
+                        "name": "barkeep_limit_text_length",
+                        "inputs": {
+                            "action": "HfHzpZoALQ",
+                            "iput_text": "9yJ7wHpAca",
+                            "end": "OcitpAMDVo"
+                        },
+                        "options": {
+                            "eend": "500"
+                        },
+                        "outputs": {
+                            "action": [
+                                "6hud5OWfkw"
+                            ],
+                            "output_text": [
+                                "Y22Ygp7WVa",
+                                "ePYnwXxYCN",
+                                "sMXhqTVUnV"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 850,
+                        "y": 1200,
+                        "z": 0,
+                        "width": 370,
+                        "height": 140,
+                        "lock": false,
+                        "name": "barkeep_limit_text_length",
+                        "inputs": {
+                            "action": "mElhlwbcgL",
+                            "iput_text": "FCc3JSLWJZ",
+                            "end": "FvLiw0GIlI"
+                        },
+                        "options": {
+                            "eend": 500
+                        },
+                        "outputs": {
+                            "action": [
+                                "EtPR9TNnyK"
+                            ],
+                            "output_text": [
                                 "VDp1bMQzao"
                             ]
                         },
@@ -42176,7 +42232,9 @@
                                     "M75DjuGuZB"
                                 ],
                                 [
-                                    "MAQxR2DVih"
+                                    "MAQxR2DVih",
+                                    "7tx9ULXvxW",
+                                    "6GDIn4Rt31"
                                 ],
                                 [
                                     "yIb3g0HQkK"
@@ -42291,10 +42349,11 @@
                         },
                         "outputs": {
                             "action": [
-                                "RmYzR1iaZh"
+                                "IqisV3D5h7"
                             ],
                             "result": [
-                                "85nTSykpSa"
+                                "85nTSykpSa",
+                                "MUX1j1EP81"
                             ]
                         },
                         "active": true
@@ -42316,9 +42375,7 @@
                             "transformation_type": "text"
                         },
                         "outputs": {
-                            "action": [
-                                "IqisV3D5h7"
-                            ],
+                            "action": [],
                             "result": [
                                 "f8fg4FijXZ"
                             ]
@@ -42367,9 +42424,7 @@
                             "description": "Back end data to edit message. LEAVE ALONE!"
                         },
                         "outputs": {
-                            "label": [
-                                "3foOX50Hvi"
-                            ]
+                            "label": []
                         },
                         "active": true
                     },
@@ -43135,7 +43190,7 @@
                         },
                         "outputs": {
                             "action": [
-                                "pItDo5iKbT"
+                                "Yh6jGe9Jlf"
                             ],
                             "result": [
                                 "DIIJtnWhll",
@@ -43163,12 +43218,8 @@
                             "type": "textinput"
                         },
                         "outputs": {
-                            "action": [
-                                "ITzRI4RLoG"
-                            ],
-                            "result": [
-                                "E5k2l4H9pE"
-                            ]
+                            "action": [],
+                            "result": []
                         },
                         "active": true
                     },
@@ -43548,7 +43599,7 @@
                         },
                         "outputs": {
                             "action": [
-                                "NE3l5lpJ7R"
+                                "nUS4LKHT8L"
                             ],
                             "text_input": [
                                 "hsOq6CWtUH"
@@ -43580,9 +43631,7 @@
                             "custom_id": ""
                         },
                         "outputs": {
-                            "action": [
-                                "PaGcxhI6bq"
-                            ],
+                            "action": [],
                             "text_input": [
                                 "nt5yzrpiEv"
                             ]
@@ -43764,6 +43813,63 @@
                                 [
                                     "WejDRdalhS"
                                 ]
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 1780,
+                        "y": 14220,
+                        "z": 0,
+                        "width": 410,
+                        "height": 180,
+                        "lock": false,
+                        "name": "control_variable",
+                        "inputs": {
+                            "action": "nUS4LKHT8L",
+                            "name": "7tx9ULXvxW",
+                            "value": "MUX1j1EP81",
+                            "search_value": "PW3qadJPVZ"
+                        },
+                        "options": {
+                            "action_type": "set",
+                            "variable_type": "global",
+                            "variable_restriction_type": "current",
+                            "workspace_search_type": "id"
+                        },
+                        "outputs": {
+                            "action": [
+                                "PaGcxhI6bq"
+                            ]
+                        },
+                        "active": true
+                    },
+                    {
+                        "color": "",
+                        "x": 2880,
+                        "y": 15230,
+                        "z": 0,
+                        "width": 410,
+                        "height": 240,
+                        "lock": false,
+                        "name": "get_variable",
+                        "inputs": {
+                            "action": "Yh6jGe9Jlf",
+                            "name": "6GDIn4Rt31",
+                            "search_value": "ZfnSjhIoFG"
+                        },
+                        "options": {
+                            "variable_type": "global",
+                            "variable_restriction_type": "current",
+                            "workspace_search_type": "id"
+                        },
+                        "outputs": {
+                            "action": [
+                                "ITzRI4RLoG"
+                            ],
+                            "value": [
+                                "E5k2l4H9pE"
                             ]
                         },
                         "active": true
